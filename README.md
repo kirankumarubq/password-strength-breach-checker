@@ -5,7 +5,7 @@ pattern analysis, and checks whether a password has ever been exposed in a
 known data breach — without ever sending your real password over the
 network.
 
-![Tests](https://github.com/<kirankumarubq>/password-strength-breach-checker/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/kirankumarubq/password-strength-breach-checker/actions/workflows/tests.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
