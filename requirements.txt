@@ -1,0 +1,4 @@
+# This project uses only the Python standard library for the core tool
+# (urllib, hashlib, argparse, getpass, math, re, dataclasses).
+# pytest is only needed to run the test suite.
+pytest>=7.0
